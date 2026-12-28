@@ -1,5 +1,12 @@
 <p align="center">
-  <img src="logo.png" alt="Plaid Pi logo: the Greek letter pi in cream on orange, charcoal and blue tartan" width="128">
+  <img src="logo.png" alt="Plaid Pi logo: the Greek letter pi in cream on orange, charcoal and blue tartan" width="256">
+</p>
+<p align="center"><em>Featuring</em></p>
+<p align="center">
+  <a href="https://github.com/defcom5-rockchip/rockchip-vaapi"><img src="https://raw.githubusercontent.com/defcom5-rockchip/rockchip-vaapi/v7.5.0/docs/branding/ticket-to-ride-800.png" alt="Number Nine Ticket to Ride, the hardware video decode driver: the release ticket of its version 7.5.0" width="460"></a>
+</p>
+<p align="center">
+  <a href="https://defcom5-rockchip.github.io/pi-desktop/features.html#pure-audio"><img src="pure-audio-logo.png" alt="Pure Audio, the headless music mode: its logo, a sine wave on a round scope beside the name" width="430"></a>
 </p>
 
 # Plaid Pi Plus (KDE Plasma)
@@ -55,9 +62,16 @@ repository is a copy of [pi-desktop v9.0.0](https://github.com/defcom5-rockchip/
 
 The image is built from many packages, each under its own licence; [LEGAL.md](https://github.com/defcom5-rockchip/pi-desktop/blob/main/LEGAL.md) lists them and
 says where the source is. The source packages of mpv, libplacebo, libdvdread, GStreamer, MPP, PipeWire and WirePlumber
-are attached to the release; LEGAL.md says where the rest is. The logo is Plaid Pi artwork by defcom5-rockchip,
-CC BY-SA 4.0. There is no warranty: see LEGAL.md.
+are attached to the release; LEGAL.md says where the rest is. There is no warranty: see LEGAL.md.
+
+The Plaid Pi logo and the Pure Audio logo are Plaid Pi artwork by defcom5-rockchip, CC BY-SA 4.0. The release ticket of
+Number Nine Ticket to Ride is the artwork of the video driver,
+[rockchip-vaapi](https://github.com/defcom5-rockchip/rockchip-vaapi): all rights reserved, loaded from the driver's
+repository and shown under the terms that repository sets for its artwork
+([docs/branding/README.md](https://github.com/defcom5-rockchip/rockchip-vaapi/blob/v7.5.0/docs/branding/README.md) there).
 
 Built from Ubuntu 26.04 packages with the Armbian build framework, on Armbian's Rockchip vendor kernel; not affiliated
-with or endorsed by Canonical, Armbian, Rockchip, Orange Pi or KDE. Not a Raspberry Pi product.
+with or endorsed by Canonical, Armbian, Rockchip, Orange Pi or KDE. Not a Raspberry Pi product. *Number Nine*, in the
+video driver's name, is a tribute to the graphics-card maker of the 1980s and 1990s; neither the driver nor Plaid Pi is
+affiliated with or endorsed by Number Nine or the successors to its assets.
 By defcom5-rockchip, with Claude (Anthropic's AI assistant) as co-engineer.
